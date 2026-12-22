@@ -31,41 +31,41 @@ side="BOTH"
 [[dependencies.${mod_id}]]
 modId="farmersdelight"
 mandatory=false
-versionRange=""
+versionRange="[0,)"
 ordering="NONE"
 side="BOTH"
 
 [[dependencies.${mod_id}]]
 modId="create"
 mandatory=false
-versionRange=""
+versionRange="[0,)"
 ordering="NONE"
 side="BOTH"
 
 [[dependencies.${mod_id}]]
 modId="jei"
 mandatory=false
-versionRange=""
+versionRange="[0,)"
 ordering="NONE"
 side="CLIENT"
 
 [[dependencies.${mod_id}]]
 modId="emi"
 mandatory=false
-versionRange=""
+versionRange="[0,)"
 ordering="NONE"
 side="CLIENT"
 
 [[dependencies.${mod_id}]]
 modId="jade"
 mandatory=false
-versionRange=""
+versionRange="[0,)"
 ordering="NONE"
 side="BOTH"
 
 [[dependencies.${mod_id}]]
 modId="theoneprobe"
 mandatory=false
-versionRange=""
+versionRange="[0,)"
 ordering="NONE"
 side="BOTH"
