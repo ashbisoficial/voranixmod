@@ -25,7 +25,5 @@ public final class ModRecipeProvider extends RecipeProvider {
 
     @Override
     protected void buildRecipes(Consumer<FinishedRecipe> writer) {
-        new com.voranix.ottoke.datagen.ModRecipeProvider(this.output).buildRecipes(writer);
-        new com.voranix.maipizza.datagen.ModRecipeProvider(this.output).buildRecipes(writer);
     }
 }

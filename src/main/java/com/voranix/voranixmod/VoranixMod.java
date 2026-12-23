@@ -1,7 +1,5 @@
 package com.voranix.voranixmod;
 
-import com.voranix.maipizza.MaiPizzaModule;
-import com.voranix.ottoke.OttokeModule;
 import com.voranix.voranixcoins.VoranixCoinsModule;
 import com.voranix.voranixmod.client.ScaleRenderHandler;
 import com.voranix.voranixmod.common.effect.ScaleDimensionRefreshHandler;
@@ -31,10 +29,7 @@ public class VoranixMod {
         ScaleEffectHandler.register();
         ScaleDimensionRefreshHandler.register();
         DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> ScaleRenderHandler::register);
-
-        OttokeModule.init(modEventBus);
         VoranixCoinsModule.init(modEventBus);
-        MaiPizzaModule.init(modEventBus);
         ModDataGenerators.register(modEventBus);
     }
 }

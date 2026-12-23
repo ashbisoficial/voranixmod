@@ -18,9 +18,6 @@ import java.util.Set;
  */
 public final class ModLootTableProvider extends LootTableProvider {
     public ModLootTableProvider(PackOutput output) {
-        super(output, Set.of(), List.of(
-                new LootTableProvider.SubProviderEntry(com.voranix.ottoke.datagen.ModBlockLootTables::new, LootContextParamSets.BLOCK),
-                new LootTableProvider.SubProviderEntry(com.voranix.maipizza.datagen.ModBlockLootTables::new, LootContextParamSets.BLOCK)
-        ));
+        super(output, Set.of(), List.of());
     }
 }
